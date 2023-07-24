@@ -20,6 +20,7 @@ Areas of Research
 
 
 == [Classes | classes]==
+# Classes #
 
 ==[Research | research]==
 
