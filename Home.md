@@ -18,11 +18,11 @@ Areas of Research
     HW/SW Co-Design
     Hardware Acceleration Technologies (FPGAs, GPUs, etc.)
 
-
-== [Classes | classes]==
 # Classes #
 
-==[Research | research]==
+# Research #
+
+
 
 
 
